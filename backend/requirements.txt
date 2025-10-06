@@ -1,0 +1,17 @@
+# Frameworks e Servidor
+fastapi
+uvicorn[standard]
+websockets
+
+# Redes e Pacotes
+scapy
+
+# Configuração e Utilitários
+python-dotenv
+PyYAML
+requests
+
+# Análise e Dados
+numpy
+# Fixa a versão do geoip2-python para ser compatível com Python 3.10
+geoip2-python==2.2.0

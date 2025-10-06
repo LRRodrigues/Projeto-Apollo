@@ -1,0 +1,21 @@
+# Arquivos de ambiente - NUNCA devem ir para o Git
+.env
+
+# Dependências do Python (pasta do ambiente virtual)
+/backend/venv/
+
+# Cache do Python
+/backend/app/__pycache__/
+
+# Dependências do Node.js (a causa do nosso erro anterior)
+/frontend/node_modules/
+
+# Arquivos de build do frontend
+/frontend/build/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de log e cache de editores
+.vscode/

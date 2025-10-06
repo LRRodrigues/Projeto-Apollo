@@ -1,0 +1,10 @@
+# Parâmetros da Missão para o Sistema de Detecção e Prevenção de Intrusão.
+port_scan_threshold: 20
+scan_time_window: 10
+threat_intelligence_url: "https://feodotracker.abuse.ch/downloads/ipblocklist.txt"
+signature_rules:
+  - { name: "SQL Injection Attempt", pattern: "(\\%27)|(\\')|(\\-\\-)|(\\%23)|(#)", severity: "HIGH" }
+  - { name: "Cross-Site Scripting (XSS)", pattern: "(<script>|alert\\(|onerror=)", severity: "HIGH" }
+  - { name: "Path Traversal", pattern: "(\\.\\./)|(\\.\\.\\\\)", severity: "MEDIUM" }
+  - { name: "Shell Command Injection", pattern: "(;|\\|||\\$\\(|\\{|<\\[)", severity: "HIGH" }
+  - { name: "Nmap User-Agent", pattern: "Nmap Scripting Engine", severity: "LOW" }
